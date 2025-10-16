@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block title %}Profile{% endblock %}
+
+{% block content %}
+    <div class="card mx-auto" style="max-width: 600px;">
+        <div class="card-body">
+            <h2 class="card-title"><i class="fas fa-user"></i> Your Profile</h2>
+            <p><strong>Username:</strong> {{ user.username }}</p>
+            <p><strong>Email:</strong> {{ user.email }}</p>
+            <p><strong>Joined:</strong> {{ user.date_joined }}</p>
+            <!-- Add more profile details or edit form if needed -->
+        </div>
+    </div>
+{% endblock %}
